@@ -1,6 +1,6 @@
 # QA Automation Framework
 
-[![CI](https://github.com/GITHUB_USERNAME/REPO_NAME/actions/workflows/ci.yml/badge.svg)](https://github.com/GITHUB_USERNAME/REPO_NAME/actions/workflows/ci.yml)
+[![CI](https://github.com/Pymasoud/Qa-Automation-Framework/actions/workflows/ci.yml/badge.svg)](https://github.com/Pymasoud/Qa-Automation-Framework/actions/workflows/ci.yml)
 
 A Selenium-based end-to-end test suite for [saucedemo.com](https://www.saucedemo.com), built with Python and Pytest. It follows the Page Object Model pattern to keep tests readable and maintainable, and runs automatically in GitHub Actions on every push and pull request.
 
